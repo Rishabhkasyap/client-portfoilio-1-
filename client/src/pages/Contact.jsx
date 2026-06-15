@@ -44,8 +44,8 @@ const CONTACT_LINKS = [
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 7061939459",
-    href: "tel:+917061939459",
+    value: "+91 ##########",
+    href: "tel:+91##########",
     tag: "02",
   },
   {
